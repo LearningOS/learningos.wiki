@@ -6,4 +6,5 @@
 - [[testsuit for alex cpu|https://github.com/LearningOS/testsuit-for-alex-cpu-2016]]
 
 ## v9 cpu related
-- [[v9 cpu/os/compiler on web|https://github.com/LearningOS/v9.js]]
+- [[v9 cpu/os/compiler framework on web|https://github.com/LearningOS/v9.js]]
+- [[ucore on v9 cpu|https://github.com/LearningOS/ucore-on-v9-cpu-2016]]
