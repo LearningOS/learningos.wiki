@@ -5,3 +5,5 @@ Welcome to the learningos wiki!
 ## [[cpu info]]
 
 ## [[os info]]
+
+## [[compiler/cpu/os on v9/ucore]]
